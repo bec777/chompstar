@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "mcdonalds-exterior",
+      "description": "Exterior view of a modern McDonald's restaurant.",
+      "imageUrl": "https://images.unsplash.com/photo-1553365857-9cc1a715084f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZXN0YXVyYW50JTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzY3MDk2Mzc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant exterior"
+    },
+    {
+      "id": "big-mac-meal",
+      "description": "A classic Big Mac meal with fries and a drink.",
+      "imageUrl": "https://images.unsplash.com/photo-1553183733-81edd1223a95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxidXJnZXIlMjBtZWFsfGVufDB8fHx8MTc2NzE0MDk5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "burger meal"
+    },
+    {
+      "id": "mcflurry",
+      "description": "A delicious McFlurry dessert.",
+      "imageUrl": "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpY2UlMjBjcmVhbXxlbnwwfHx8fDE3NjcxMDAzODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ice cream"
+    },
+    {
+      "id": "coffee-shop-exterior",
+      "description": "Exterior of a cozy, modern coffee shop.",
+      "imageUrl": "https://images.unsplash.com/photo-1690245889220-60f02ac39790?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYWZlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzY3MTQwOTk3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe exterior"
+    },
+    {
+      "id": "latte-art",
+      "description": "A freshly made latte with beautiful art on top.",
+      "imageUrl": "https://images.unsplash.com/photo-1589985902809-39d25db22101?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBsYXR0ZXxlbnwwfHx8fDE3NjcxNDA5OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee latte"
+    },
+    {
+      "id": "croissant",
+      "description": "A golden, flaky croissant on a plate.",
+      "imageUrl": "https://images.unsplash.com/photo-1737700087841-f2bc25eb0b10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYXN0cnklMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzY3MTE5MTIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastry croissant"
+    },
+    {
+      "id": "tech-store-exterior",
+      "description": "The sleek exterior of a modern tech retail store.",
+      "imageUrl": "https://images.unsplash.com/photo-1752754331999-a20ee211ec20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdG9yZSUyMGV4dGVyaW9yfGVufDB8fHx8MTc2NzE0MDk5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "store exterior"
+    },
+    {
+      "id": "phone-repair",
+      "description": "A technician repairing a smartphone screen.",
+      "imageUrl": "https://images.unsplash.com/photo-1550041473-d296a3a8a18a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwaG9uZSUyMHJlcGFpcnxlbnwwfHx8fDE3NjcxNDA5OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "phone repair"
+    },
+    {
+      "id": "review-photo-1",
+      "description": "User-submitted photo of a half-eaten burger.",
+      "imageUrl": "https://images.unsplash.com/photo-1685633224237-71b3a2022715?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmb29kJTIwYnVyZ2VyfGVufDB8fHx8MTc2NzAzMTMzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food burger"
+    },
+    {
+      "id": "review-photo-2",
+      "description": "User-submitted photo of coffee spilled on a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1617902206819-ec9955c8fa44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BpbGxlZCUyMGNvZmZlZXxlbnwwfHx8fDE3NjcxNDA5OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spilled coffee"
+    }
+  ]
+}
